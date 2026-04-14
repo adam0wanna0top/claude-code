@@ -33,32 +33,32 @@ type Segments = {
 };
 const POSES: Record<ClawdPose, Segments> = {
   default: {
-    r1L: ' ▐',
-    r1E: '▛███▜',
-    r1R: '▌',
-    r2L: '▝▜',
-    r2R: '▛▘'
+    r1L: '  ',
+    r1E: '╔═╗╦ ',
+    r1R: '  ',
+    r2L: '╠═╣║ ',
+    r2R: '  '
   },
   'look-left': {
-    r1L: ' ▐',
-    r1E: '▟███▟',
-    r1R: '▌',
-    r2L: '▝▜',
-    r2R: '▛▘'
+    r1L: '  ',
+    r1E: '╔═╗╦ ',
+    r1R: '  ',
+    r2L: '╠═╣║ ',
+    r2R: '  '
   },
   'look-right': {
-    r1L: ' ▐',
-    r1E: '▙███▙',
-    r1R: '▌',
-    r2L: '▝▜',
-    r2R: '▛▘'
+    r1L: '  ',
+    r1E: '╔═╗╦ ',
+    r1R: '  ',
+    r2L: '╠═╣║ ',
+    r2R: '  '
   },
   'arms-up': {
-    r1L: '▗▟',
-    r1E: '▛███▜',
-    r1R: '▙▖',
-    r2L: ' ▜',
-    r2R: '▛ '
+    r1L: '  ',
+    r1E: '╔═╗╦ ',
+    r1R: '  ',
+    r2L: '╠═╣║ ',
+    r2R: '  '
   }
 };
 
@@ -140,7 +140,7 @@ export function Clawd(t0) {
   }
   let t8;
   if ($[16] === Symbol.for("react.memo_cache_sentinel")) {
-    t8 = <Text color="clawd_body" backgroundColor="clawd_background">█████</Text>;
+    t8 = <Text color="clawd_body" backgroundColor="clawd_background">╚═╝╩ </Text>;
     $[16] = t8;
   } else {
     t8 = $[16];
@@ -164,7 +164,7 @@ export function Clawd(t0) {
   }
   let t11;
   if ($[22] === Symbol.for("react.memo_cache_sentinel")) {
-    t11 = <Text color="clawd_body">{"  "}▘▘ ▝▝{"  "}</Text>;
+    t11 = <Text color="clawd_body">{"  "}ZYT {"  "}</Text>;
     $[22] = t11;
   } else {
     t11 = $[22];
